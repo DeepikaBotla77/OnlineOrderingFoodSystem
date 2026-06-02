@@ -1,0 +1,6 @@
+===== ONLINE FOOD BILL =====
+Order ID: ORD1001
+
+Biryani - 200 x 2 = 400
+
+Total Bill: 400
